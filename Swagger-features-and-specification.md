@@ -21,3 +21,17 @@ The default Swagger UI can be seen at the [pet store demo](http://petstore.swagg
 The default Swagger UI includes a box at the top of the screen for typing in the URL for any api-docs.
 Since the Swagger UI is completely dynamic, it will read in the api-docs from any site and render the API documentation and enable the calling of the REST APIs.
 The default Swagger UI can be installed through `npm install swagger-ui`, and the HTML templates can be modified to your liking.
+
+## Creating Your Swagger Specification
+The api-docs URL that typically lives on the server and is used by both the client and the Swagger UI is referred to as a Swagger Specification.
+The Swagger Specification is made up of two files:
+- **Resource Listing:** Lists the APIs that are available and gives a brief description of them.
+- **API Description:** Detailed description of each API in the Resource Listing, including both the functional description (parameters, function names, return values) and human-readable description of how to use the API.
+
+The actual api-docs URL is a Resource Listing JSON that describes the Swagger resources that are available, where they live, and how to use them.
+If you type the api-docs URL into your browser, you will see the resource listing.
+
+There are three ways to create a Swagger Specification, depending on which server you are using:
+- **Codegen:** This is the traditional way of creating a Swagger Specification. The [swagger codegen](https://github.com/wordnik/swagger-codegen) converts annotations in your code into the Swagger Specification. For an example of the annotations see [this code](https://github.com/swagger-api/swagger-codegen/blob/master/samples/server/petstore/jaxrs/src/main/java/io/swagger/api/PetApi.java).
+- **Automatically:** Some servers, such as [swagger-node-express](https://npmjs.org/package/swagger-node-express) and [swagger-play](https://github.com/wordnik/swagger-core/tree/master/modules/swagger-play2), will create both your REST APIs and your Swagger Specification for you at the same time.
+- **Manually:** And finally, you can always create your Swagger specification by writing the JSON by hand. After you write your Swagger specification (or if you get a Swagger specification from a different server) you can use one of the Server generators to create your code, such as the [node.js server generator](https://github.com/wordnik/swagger-codegen/tree/master/samples/server-generator/node)
