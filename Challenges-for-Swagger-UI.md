@@ -14,3 +14,12 @@ add a flag that allows setting whether default values are sent or displayed only
 [issue #1258](https://github.com/swagger-api/swagger-ui/issues/1258)
 
 [features label](https://github.com/swagger-api/swagger-ui/labels/Feature)
+
+#Regression
+
+config for booleanValues gone.
+It seems this feature was lost at some point. We can either declare the feature obsolete or fix it. There's no reference in the current code anywhere to booleanValues.
+
+[issue #1272](https://github.com/swagger-api/swagger-ui/issues/1272)
+
+[regression label](https://github.com/swagger-api/swagger-ui/labels/Regression)
