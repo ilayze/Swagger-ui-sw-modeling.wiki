@@ -1,5 +1,7 @@
-Given documentation and source code
+Given documentation and source code.
+Swagger [specification repository](https://github.com/swagger-api/swagger-spec) – provides references for swagger related documentation and tools.
 
-[Swagger spec repository](https://github.com/swagger-api/swagger-spec)
+Repository – src/main/html/index.html - the main swagger ui html page.
+Src/main/javascript/Swaggerui.js – the main javascript file for swagger.
 
 [Swagger site](http://swagger.io/)
